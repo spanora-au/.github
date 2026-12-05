@@ -14,6 +14,5 @@ Power Platform work, from Melbourne.
 ### Repositories
 
 - [guides](https://github.com/spanora-au/guides): 46 guides for Australian small businesses, each linking to the full version
-- [messenger-bot](https://github.com/spanora-au/messenger-bot): the Facebook Messenger and Instagram bot that answers Spanora's own messages, on Cloudflare Workers
 
 [spanora.au](https://spanora.au/) · [Facebook](https://www.facebook.com/spanora.au) · [Instagram](https://www.instagram.com/spanora.au) · [LinkedIn](https://www.linkedin.com/company/spanora-au)
